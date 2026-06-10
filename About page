@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Group Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Group Alpha</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section>
+    <h2>About the Project</h2>
+
+    <p>
+        This website was created as part of the Introduction to Web
+        Development course. It showcases the use of HTML, CSS, and
+        JavaScript to build a basic static website.
+    </p>
+
+    <h3>Group Members</h3>
+    <ul>
+        <li>NYANTAKYI SAMUEL</li>
+        <li>Member 2</li>
+        <li>Member 3</li>
+        <li>Member 4</li>
+    </ul>
+</section>
+
+<footer>
+    <p>&copy; 2026 Group Alpha</p>
+</footer>
+
+</body>
+</html>
